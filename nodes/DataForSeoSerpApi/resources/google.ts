@@ -1092,6 +1092,43 @@ export const GoogleOperations: INodeProperties[] = [
 		},
 	},
 	{
+		displayName: 'Resolve Goto Redirect URLs?',
+		name: 'resolve_goto_urls',
+		type: 'boolean',
+		hint: "Set to true to resolve goto redirect URLs in SERPs.",
+		default: true,
+		displayOptions: {
+			show: {
+				operation: [
+					'get-live-google-organic-serp-regular',
+					'get-live-google-organic-serp-advanced',
+					'get-google-organic-serp-regular',
+					'get-google-organic-serp-advanced',
+					'get-google-organic-serp-html'
+				],
+			},
+		},
+	},
+	{
+		displayName: 'Resolve Poisoned SERP Results?',
+		name: 'resolve_poisoned_results',
+		type: 'boolean',
+		hint: "Set to true to detect and resolve poisoned SERPs.",
+		default: true,
+		displayOptions: {
+			show: {
+				operation: [
+					'get-live-google-organic-serp-regular',
+					'get-live-google-organic-serp-advanced',
+					'get-live-google-organic-serp-html',
+					'get-google-organic-serp-regular',
+					'get-google-organic-serp-advanced',
+					'get-google-organic-serp-html'
+				],
+			},
+		},
+	},
+	{
 		displayName: 'Search Engine Domain',
 		name: 'se_domain',
 		type: 'string',

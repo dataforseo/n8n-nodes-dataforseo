@@ -22,6 +22,8 @@ export async function getLiveGoogleOrganicSERPRegular(ef: IExecuteFunctions, i: 
 			depth: ef.getNodeParameter('depth', i) || null,
 			target: ef.getNodeParameter('target', i) || null,
 			group_organic_results: ef.getNodeParameter('group_organic_results', i),
+			resolve_goto_urls: ef.getNodeParameter('resolve_goto_urls', i),
+			resolve_poisoned_results: ef.getNodeParameter('resolve_poisoned_results', i),
 			max_crawl_pages: ef.getNodeParameter('max_crawl_pages', i) || null,
 			search_param: ef.getNodeParameter('search_param', i) || null
 		}]
@@ -57,6 +59,8 @@ export async function getLiveGoogleOrganicSERPAdvanced(ef: IExecuteFunctions, i:
 			load_async_ai_overview: ef.getNodeParameter('load_async_ai_overview', i) || null,
 			search_param: ef.getNodeParameter('search_param', i) || null,
 			remove_from_url: parsedRemoveFromUrl.length ? parsedRemoveFromUrl : null,
+			resolve_goto_urls: ef.getNodeParameter('resolve_goto_urls', i),
+			resolve_poisoned_results: ef.getNodeParameter('resolve_poisoned_results', i)
 		}]
 	};
 
@@ -79,7 +83,8 @@ export async function getLiveGoogleOrganicSERPHTML(ef: IExecuteFunctions, i: num
 			max_crawl_pages: ef.getNodeParameter('max_crawl_pages', i) || null,
 			search_param: ef.getNodeParameter('search_param', i) || null,
 			load_async_ai_overview: ef.getNodeParameter('load_async_ai_overview', i) || null,
-			expand_ai_overview: ef.getNodeParameter('expand_ai_overview', i) || null
+			expand_ai_overview: ef.getNodeParameter('expand_ai_overview', i) || null,
+			resolve_poisoned_results: ef.getNodeParameter('resolve_poisoned_results', i)
 		}]
 	};
 
@@ -113,7 +118,9 @@ export async function getGoogleOrganicSERPRegular(ef: IExecuteFunctions, i: numb
 			load_async_ai_overview: ef.getNodeParameter('load_async_ai_overview', i) || null,
 			expand_ai_overview: ef.getNodeParameter('expand_ai_overview', i) || null,
 			search_param: ef.getNodeParameter('search_param', i) || null,
-			remove_from_url: parsedRemoveFromUrl.length ? parsedRemoveFromUrl : null
+			remove_from_url: parsedRemoveFromUrl.length ? parsedRemoveFromUrl : null,
+			resolve_goto_urls: ef.getNodeParameter('resolve_goto_urls', i),
+			resolve_poisoned_results: ef.getNodeParameter('resolve_poisoned_results', i)
 		}]
 	};
 
@@ -147,7 +154,9 @@ export async function getGoogleOrganicSERPAdvanced(ef: IExecuteFunctions, i: num
 			load_async_ai_overview: ef.getNodeParameter('load_async_ai_overview', i) || null,
 			expand_ai_overview: ef.getNodeParameter('expand_ai_overview', i) || null,
 			search_param: ef.getNodeParameter('search_param', i) || null,
-			remove_from_url: parsedRemoveFromUrl.length ? parsedRemoveFromUrl : null
+			remove_from_url: parsedRemoveFromUrl.length ? parsedRemoveFromUrl : null,
+			resolve_goto_urls: ef.getNodeParameter('resolve_goto_urls', i),
+			resolve_poisoned_results: ef.getNodeParameter('resolve_poisoned_results', i)
 		}]
 	};
 
@@ -181,7 +190,9 @@ export async function getGoogleOrganicSERPHTML(ef: IExecuteFunctions, i: number)
 			load_async_ai_overview: ef.getNodeParameter('load_async_ai_overview', i) || null,
 			expand_ai_overview: ef.getNodeParameter('expand_ai_overview', i) || null,
 			search_param: ef.getNodeParameter('search_param', i) || null,
-			remove_from_url: parsedRemoveFromUrl.length ? parsedRemoveFromUrl : null
+			remove_from_url: parsedRemoveFromUrl.length ? parsedRemoveFromUrl : null,
+			resolve_goto_urls: ef.getNodeParameter('resolve_goto_urls', i),
+			resolve_poisoned_results: ef.getNodeParameter('resolve_poisoned_results', i)
 		}]
 	};
 
